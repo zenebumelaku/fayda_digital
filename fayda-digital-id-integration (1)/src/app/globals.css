@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+/*
+  Surface: Ethiopian government service-counter ledger.
+  Warm ledger stock, hairline rules, rubber-stamp ink.
+
+  Custom classes live in @layer components so Tailwind utilities
+  (text-stamp, leading-tight, …) can still override them.
+*/
+@theme {
+  --color-paper: #f4efe4;
+  --color-paper-deep: #ebe3d3;
+  --color-panel: #fdfbf6;
+  --color-rule: #d9d2c2;
+  --color-rule-strong: #b9b0a0;
+  --color-ink: #3b3a32;
+  --color-ink-soft: #8a8474;
+  --color-ink-faint: #a9a294;
+  --color-green-900: #0a3a24;
+  --color-green-700: #0f5132;
+  --color-green-500: #2e7d53;
+  --color-green-100: #cfe3d6;
+  --color-stamp: #b3261e;
+  --color-stamp-soft: #e8d3d1;
+
+  --font-serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  --font-eth: "Noto Sans Ethiopic", "IBM Plex Sans", sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    /* Ledger stock: faint horizontal ruling + two soft ink washes */
+    background-image:
+      linear-gradient(to bottom, rgba(59, 58, 50, 0.035) 1px, transparent 1px),
+      radial-gradient(circle at 18% 12%, rgba(15, 81, 50, 0.05), transparent 45%),
+      radial-gradient(circle at 88% 78%, rgba(179, 38, 30, 0.035), transparent 40%);
+    background-size: 100% 32px, 100% 100%, 100% 100%;
+  }
+
+  ::selection {
+    background: var(--color-green-100);
+    color: var(--color-green-900);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-green-700);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* Tracked micro-caps caption — the detail that carries the form voice */
+  .caption {
+    font-family: var(--font-sans);
+    font-size: 0.625rem;
+    line-height: 1.1;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--color-ink-soft);
+  }
+
+  .caption-eth {
+    font-family: var(--font-eth);
+    letter-spacing: 0.06em;
+    text-transform: none;
+    font-weight: 500;
+  }
+
+  /* Amharic needs more air than Latin */
+  .am {
+    font-family: var(--font-eth);
+    line-height: 1.85;
+  }
+
+  .num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+  }
+
+  /* Perforated ticket-stub edge */
+  .perforate-y {
+    background-image: radial-gradient(circle at center, var(--color-paper) 0 3px, transparent 3.5px);
+    background-size: 8px 14px;
+    background-repeat: repeat-y;
+  }
+
+  .thin-scroll::-webkit-scrollbar {
+    height: 10px;
+    width: 10px;
+  }
+  .thin-scroll::-webkit-scrollbar-track {
+    background: var(--color-paper-deep);
+  }
+  .thin-scroll::-webkit-scrollbar-thumb {
+    background: var(--color-rule-strong);
+    border: 2px solid var(--color-paper-deep);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

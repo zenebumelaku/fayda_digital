@@ -1,0 +1,174 @@
+{
+  "version": "1.0.0",
+  "source": "Seed corpus. Replace with your own FAQ / step content — the retriever reads this file at runtime.",
+  "documents": [
+    {
+      "id": "faq-001",
+      "category": "ማስገባት · Enrollment",
+      "lang": ["am", "en"],
+      "title": { "am": "የፋይዳ መታወቂያ ማመዝገብ", "en": "Enrolling for a Fayda ID" },
+      "body": {
+        "am": "ማመዝገብ በየካቢው ወይም በተመራ የአካባቢ ማዕከል ይደረጋል። ከእጅ ፊት ወይም ከጣት ምስል ተጠቃሚ ሆነህ መመዝገብ ይችላል። ለማመዝገብ የቤት አደራ ወይም ስልክ ሊንክ ያስፈልጋል። ከመመዝገብዎ በኋላ የአይዲ ቁጥር (FIN) ይሰጣል።",
+        "en": "Enrolment happens at a woreda office or an authorised centre. You can register using your face or your fingerprint. A phone number or an address is required. After enrolment you receive a Fayda Identification Number (FIN)."
+      },
+      "steps": {
+        "am": ["አካባቢውን የፋይዳ ማዕከል ፈልግ", "የቤት አደራ ወይም ስልክ ቁጥር አዘጋጅ", "የፊት ምስል ወይም የጣት ምስል ሰጥት", "የማረጋገጫ መልእክት (OTP) ተቀብል", "የፋይዳ መታወቂያ ካርድና FIN ተቀበል"],
+        "en": ["Find the nearest Fayda centre", "Have your address or phone number ready", "Provide a face or fingerprint sample", "Confirm with the one-time password (OTP)", "Collect your Fayda card and FIN"]
+      }
+    },
+    {
+      "id": "faq-002",
+      "category": "የመታወቂያ ማረጋገጥ · Verification",
+      "lang": ["am", "en"],
+      "title": { "am": "ስልክ ላይ የOTP መልእክት አልደረሰኝም", "en": "I did not receive the OTP" },
+      "body": {
+        "am": "መጀመሪያ ስልክ ቁጥርዎ ትክክለኛ መሆኑን ያረጋግጡ። ቀጥሎ የአይዲ አገልግሎት አስተዳደር ውስጥ ያለውን የስልክ ማቋረጥ ሁኔታ ይመልከቱ። ባለፈው ጥቅምት ውስጥ የተላከው OTP በድገ ጊዜ መለወጥ ይችላል። ለጥያቄ ወደ ድጋፍ ማዕከል ያግኙ።",
+        "en": "First confirm your phone number is correct, then check that the line is not suspended. A one-time password is valid for a short window only. If several codes were sent, use the newest one. Contact support if the problem continues."
+      },
+      "steps": {
+        "am": ["ስልክ ቁጥርዎን ያረጋግጡ", "አዲሱን OTP ብቻ ይጠቀሙ", "ከ5 ደቂቃ በኋላ እንደገና ይሞክሩ", "ደጋፊ ማዕከል ያግኙ"],
+        "en": ["Check your phone number", "Use only the newest code", "Try again after five minutes", "Contact the support desk"]
+      }
+    },
+    {
+      "id": "faq-003",
+      "category": "ስህተት መጠገን · Corrections",
+      "lang": ["am", "en"],
+      "title": { "am": "በመታወቂያ ላይ የስም ስህተት ማስተካከል", "en": "Correcting a name on the ID" },
+      "body": {
+        "am": "የስም ስህተት ማስተካከል በመጀመሪያ የመመዝገቢያ ማዕከል ላይ ይደረጋል። የመጀመሪያው የተመዘገበበት ማስረጃ (የደብረ ዘይት፣ የትምህርት ማስረጃ ወይም የገዛ ደብዳቤ) ያስፈልጋል። በተጨማሪም በአካል መገኘት ያስፈልጋል።",
+        "en": "Name corrections are made at the centre where you first enrolled. Bring the original supporting document used at registration — a birth certificate, school record or letter of attestation — and appear in person."
+      },
+      "steps": {
+        "am": ["የመመዝገቢያ ማዕከል ተገኝ", "የመጀመሪያ ማስረጃ ይዘህ ቀርብ", "የማረጋገጫ ሂደት ተካትት", "የተስተካከለ ካርድ ተቀበል"],
+        "en": ["Locate your original enrolment centre", "Bring the original supporting document", "Complete the verification interview", "Collect the corrected card"]
+      }
+    },
+    {
+      "id": "faq-004",
+      "category": "የካርድ ጥጋብ · Card replacement",
+      "lang": ["am", "en"],
+      "title": { "am": "የፋይዳ ካርድ ጠፍቶ / ተበላሽቷል", "en": "Lost or damaged Fayda card" },
+      "body": {
+        "am": "ካርድዎ ከጠፋ ወይም ከተበላሽ ቢሆን በመጀመሪያ ጥፋቱን ለማሳወቅ ወደ ድጋፍ ማዕከል ያግኙ። ከዚያ በመመዝገቢያ ማዕከል ላይ ይጠየቁ፤ አዲስ ካርድ በመቆጣጠሪያ ክፍል ይሰጣል። የካርድ ማውጣት ክፍል ይከፈል ይሆናል።",
+        "en": "Report a lost or damaged card to the support desk first, then appear at an enrolment centre for a replacement. A card issuance fee applies and you will be asked to authenticate again."
+      },
+      "steps": {
+        "am": ["ጥፋቱን ወደ ድጋፍ ማዕከል አሳውቅ", "በማዕከል ላይ አዲስ ካርድ ጠይቅ", "ከመነሻ ቀኑ ጋር የማረጋገጫ ሂደት አጠናቅቅ", "አዲስ ካርድ ተቀበል"],
+        "en": ["Report the loss to support", "Request a replacement at a centre", "Complete re-authentication", "Collect the new card"]
+      }
+    },
+    {
+      "id": "faq-005",
+      "category": "የስልክ ቁጥር ማገናኛ · Phone linking",
+      "lang": ["am", "en"],
+      "title": { "am": "ስልክ ቁጥር ለፋይዳ መገናኘት", "en": "Linking a phone number to Fayda" },
+      "body": {
+        "am": "ስልክ ቁጥር መገናኘት በሞባይል አፕሊኬሽን ወይም በባንክ አገልግሎት ይደረጋል። ቁጥሩ በእጅዎ መሆኑን ለማረጋገጥ የአይዲ አገልግሎት OTP ይልክልዎታል። አንድ ስልክ ቁጥር ለብዙ መታወቂያ መገናኘት አይፈቀድም።",
+        "en": "A phone number is linked through the mobile app or a bank channel. You confirm ownership with an OTP sent to that number. One number cannot be linked to more than one identity."
+      },
+      "steps": {
+        "am": ["ሞባይል አፕሊኬሽን ክፈት", "የስልክ ቁጥር አስገባ", "የተላከውን OTP አስገባ", "ማገናኛውን አረጋግጥ"],
+        "en": ["Open the mobile app", "Enter the number", "Type the OTP you received", "Confirm the link"]
+      }
+    },
+    {
+      "id": "faq-006",
+      "category": "የግላዊነት መብት · Privacy",
+      "lang": ["am", "en"],
+      "title": { "am": "የምስልና የጣት መረጃ ይቀመጣል?", "en": "Is biometric data stored by this app?" },
+      "body": {
+        "am": "አጥፋ ባህሪያት ምስሎችን ወይም የጣት ምስሎችን ይህ መተግበሪያ አይቀምጥም። የማንነት ማረጋገጫ በአይዲ አገልግሎት በኩል ይደረጋል፤ ውጤቱ ብቻ ይቀመጣል። የግል መረጃዎች ለመታወቂያ ማሳያ ብቻ ይጠቀማሉ።",
+        "en": "This application stores no fingerprint images, no face images and no raw biometric templates. Authentication happens at the identity service; only the result is kept. Your profile data is used solely to display the service screen."
+      },
+      "steps": {
+        "am": ["የአይዲ አገልግሎት ብቻ ያረጋግጣል", "ምንም የአጥፋ መረጃ አይቀመጥም", "የቀሪ መረጃ ለማሳያ ብቻ ይጠቀማል", "መረጃዎን ለማየት መብትዎ አለ"],
+        "en": ["Verification happens at the identity service", "No biometric data is stored here", "Retained data is display-only", "You may request a copy of your data"]
+      }
+    },
+    {
+      "id": "faq-007",
+      "category": "የፋይዳ ቁጥር · FIN / FAN",
+      "lang": ["am", "en"],
+      "title": { "am": "FIN እና FAN ልዩነት", "en": "Difference between FIN and FAN" },
+      "body": {
+        "am": "የፋይዳ መታወቂያ ቁጥር (FIN) ቋሚ የሆነ የአካል ቁጥር ነው። የፋይዳ ተለይቶ የሚታወቅ ቁጥር (FAN) ለአጠቃቀም የሚሰጥ ተለይቶ የሚታወቅ ቁጥር ነው፤ በአጠቃቀም ላይ የማንነት ማረጋገጫ ሲደረግ FIN ሳይታይ ይጠቀማል።",
+        "en": "The Fayda Identification Number (FIN) is your permanent national number. The Fayda Alias Number (FAN) is a short-lived pseudonymous alias used for verification so that the FIN is never exposed during a transaction."
+      },
+      "steps": {
+        "am": ["FIN ቋሚ ነው", "FAN ለአጠቃቀም ብቻ ነው", "ማረጋገጫ ላይ FAN ይጠቀማል", "ሁለቱም በመታወቂያ ላይ ተመዝግበዋል"],
+        "en": ["FIN is permanent", "FAN is for a single use context", "Verification uses the FAN", "Both are recorded at enrolment"]
+      }
+    },
+    {
+      "id": "faq-008",
+      "category": "የአገልግሎት ማስያዝ · Service booking",
+      "lang": ["am", "en"],
+      "title": { "am": "በቅድሚያ ቀናት ማስያዝ", "en": "Booking an appointment" },
+      "body": {
+        "am": "ቀናት ማስያዝ በአገልግሎት ማስያዣ በመተግበሪያው ወይም በስልክ ይደረጋል። በቀን መዝግቦ ካደረጉ የሚቀጥለው የክፍት ጊዜ ይቀርባል። ቀኑን ለመቀየር ከቀጠሮው በፊት 24 ሰዓት መስፈል ይገባል።",
+        "en": "Appointments are booked in the app or by phone. After choosing a date the available slots are shown. A booking may be moved up to 24 hours before the appointment."
+      },
+      "steps": {
+        "am": ["አገልግሎት ማስያዣ ክፈት", "ቀን እና ቦታ ምረጽ", "ነጻነት ቀናት ተመልከት", "ቀጠሮውን አረጋግጥ"],
+        "en": ["Open appointment booking", "Pick a date and location", "Review available slots", "Confirm the appointment"]
+      }
+    },
+    {
+      "id": "faq-009",
+      "category": "ትኩረት · Scope",
+      "lang": ["am", "en"],
+      "title": { "am": "ይህ መተግበሪያ ምን መረጃ ይወስዳል?", "en": "What data does this application take?" },
+      "body": {
+        "am": "ይህ መተግበሪያ የሚወስደው የስም፣ የስልክ ቁጥር (ተሸጋሪ) እና የአገልግሎት ቋንቋ ብቻ ነው። ኢሜይል፣ አድራሻ፣ የልደት ቀን፣ ሲም እና የጣት መረጃ አይጠይቁም።",
+        "en": "This application requests only your name, a masked phone number and your preferred language. It does not ask for an email address, an address, a date of birth, a photo or any biometric sample."
+      },
+      "steps": {
+        "am": ["ስም — ይጠይቃል", "ስልክ ቁጥር — ተሸጋሪ ይቀመጣል", "ኢሜይል፣ አድራሻ፣ ሲም — አይጠይቁም", "ማንነት ማረጋገጫ በአይዲ አገልግሎት ይደረጋል"],
+        "en": ["Name — requested", "Phone number — stored masked", "Email, address, photo — never requested", "Identity proofing happens at the identity service"]
+      }
+    },
+    {
+      "id": "faq-010",
+      "category": "ስህተት · Errors",
+      "lang": ["am", "en"],
+      "title": { "am": "«የማረጋገጫ ሂደት አልተሳካም» ማብራሪያ", "en": "Meaning of “verification failed”" },
+      "body": {
+        "am": "ይህ ማለት የመመዝገቢያ መረጃዎ ከተለያየ መሆኑን ያመለክታል። ተመሳሳይ ስም ያለው ሰው ከመመዝገቢያ ማዕከል ከተለያየ ቢሆን ይህ ሊፈጠር ይችላል። በተጨማሪም የOTP ጊዜው ካለፈ ሊፈጠር ይችላል።",
+        "en": "This means your enrolment details did not match. It can happen when two people share a name, or when the one-time password window has expired. Retry, or visit a centre with your original document."
+      },
+      "steps": {
+        "am": ["OTP እንደገና ይጠይቁ", "የስም ትክክለኛነትዎን ያረጋግጡ", "ከ originals ጋር ወደ ማዕከል ቀርብ", "ትርጉም ለመጠየቅ ደጋፊ ማዕከል ያግኙ"],
+        "en": ["Request a new OTP", "Check the spelling of your name", "Visit a centre with your originals", "Ask support for an explanation"]
+      }
+    },
+    {
+      "id": "faq-011",
+      "category": "ስብሰባ · Access",
+      "lang": ["am", "en"],
+      "title": { "am": "ስልክ አይጠቀም የማይችል ሰው", "en": "If you cannot use a phone" },
+      "body": {
+        "am": "ስልክ የሌለዎት ቢሆን በማዕከል ላይ ያለ በይነገጽ በአካል መገኘት ያረጋግጣሉ። የOTP መለወጥ ወይም በፊት የተመዘገበበት ስልክ መቀየር በማዕከል ላይ ይደረጋል።",
+        "en": "If you have no phone you can verify in person at a centre. Changing or replacing a previously registered number is also handled at the centre with your original document."
+      },
+      "steps": {
+        "am": ["በአካል ወደ ማዕከል ቀርብ", "የመጀመሪያ ማስረጃ ይዘህ ና", "የማስተካከያ ቅጽ ሞልጥ", "ሙሉ የማረጋገጫ ሂደት አጠናቅቅ"],
+        "en": ["Visit a centre in person", "Bring your original document", "Complete the correction form", "Finish the verification interview"]
+      }
+    },
+    {
+      "id": "faq-012",
+      "category": "የትኩረት ዙር · Rollover",
+      "lang": ["am", "en"],
+      "title": { "am": "ስብሰባው ስለሚያልቀው", "en": "When your session ends" },
+      "body": {
+        "am": "የማረጋገጫ ስብሰባ 30 ደቂቃ ቆይታ ከሞላ ራሱ ይዘጋል። የሚቀጥለውን ጊዜ አዲስ ስብሰባ መክፈት ይጠበቅዎታል። ምንም የግል መረጃ በአሳሽ ላይ አይቀመጥም።",
+        "en": "A session closes automatically after 30 minutes of inactivity. You simply start a new sign-in. Nothing is kept in the browser between sessions."
+      },
+      "steps": {
+        "am": ["30 ደቂቃ ተዘግቷል", "አዲስ ስብሰባ ክፈት", "ውጤቱ ብቻ ይቀመጣል", "በአሳሽ ላይ ምንም አይቀመጥም"],
+        "en": ["30 minutes elapsed", "Start a new sign-in", "Only the result is retained", "Nothing is kept in the browser"]
+      }
+    }
+  ]
+}
